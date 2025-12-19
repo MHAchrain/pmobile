@@ -99,3 +99,30 @@ Aplikasi menggunakan konsep **client–server**:
    ```bash
    git clone https://github.com/MHAchrain/pmobile
    ```
+
+## 📦 Dependencies
+
+Aplikasi Notes ini menggunakan beberapa dependency Flutter untuk mendukung fitur utama aplikasi, antara lain:
+
+- **flutter**  
+  Framework utama untuk pengembangan aplikasi mobile berbasis Android.
+
+- **cupertino_icons (^1.0.8)**  
+  Menyediakan ikon bergaya iOS untuk komponen antarmuka pengguna.
+
+- **provider (^6.1.5+1)**  
+  Digunakan sebagai state management untuk mengelola perubahan data dan memastikan UI diperbarui secara otomatis.
+
+- **shared_preferences (^2.5.3)**  
+  Digunakan untuk menyimpan data preferensi pengguna secara lokal, seperti status login dan pengaturan tema (light/dark).
+
+- **http (^1.6.0)**  
+  Digunakan untuk melakukan komunikasi REST API sederhana menggunakan metode HTTP seperti GET dan POST.
+
+- **dio (^5.9.0)**  
+  Digunakan sebagai HTTP client alternatif untuk menangani request API yang lebih kompleks serta error handling.
+
+- **rename_app (^1.6.5)**  
+  Digunakan untuk mengubah nama aplikasi dan package name secara cepat dan mudah.
+
+Seluruh dependency dan versinya dapat dilihat pada file `pubspec.yaml`.
